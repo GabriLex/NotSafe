@@ -131,11 +131,3 @@ Most antivirus solutions will flag this script as malicious due to its behavior 
 ---
 
 **REMEMBER: With great power comes great responsibility. Use this knowledge ethically and legally.**
-
-```
-dBBBBb  dBBBP dBBBBP dBBBBBBP dBBBBP dBBBBBb  
-   dBP dBP.BP dBP.BP      dBP dBP        BB    
-  dBP dBP.BP dBP.BP     dBP  dBP    dBP  BB    
- dBP dBP.BP dBP.BP     dBP   dBP    dBP  BB    
-dBP dBBBBP dBBBBP     dBP    dBBBBP dBBBBBBB   
-```
